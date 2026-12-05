@@ -1,0 +1,33 @@
+Exported and matched 18 named declarations.
+Export bytes: 150635702
+Export SHA-256: 7fad9780a4656b088969238bc2b9f480cc2fb38ad4e707e8eda6efd6f1261072
+Checker SHA-256: 092d2b82de9c180ef843697f06e33209774c13664f613c3ce1dfb8b1d62c292a
+Permitted axioms: Classical.choice, Quot.sound, propext
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 20334 declarations with no errors
+
+Requested declarations
+FibreJacobian.target
+FibreMultiplicity.exists_simple
+IntegerFamily.determinant_one
+IntegerFamily.evaluation
+IntegerFamily.fibreEquiv
+IntegerFamily.generic_degree
+IntegerFamily.surjective_iff
+IntegerFibre.chartFibreEquiv
+IntegerFibre.chart_equations
+IntegerFibre.cubic_hole
+IntegerFibre.nonempty_chart_fibre
+IntegerFibre.outputs_on_chart
+IntegerFibre.quadratic_remainder
+IntegerFibre.quartic_hole
+IntegerFibre.sourceChart
+IntegerFibre.surjective_from_five
+IntegralExtension.numerators
+IntegralExtension.outputs_zero

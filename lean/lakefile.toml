@@ -1,0 +1,12 @@
+name = "rankTwo"
+version = "0.1.0"
+defaultTargets = ["ReviewProofs"]
+
+[[require]]
+name = "algebraicAnalysis"
+git = "https://github.com/itpplasma/algebraic-analysis.git"
+rev = "22b3946c0cfc13960cd238319acea76ae0d5f168"
+
+[[lean_lib]]
+name = "ReviewProofs"
+roots = ["FibreCount", "FibreJacobian", "FibreMap", "FibreMultiplicity", "FibreThreshold", "GenericFibre", "IntegerFamily", "IntegerFamilyAudit", "IntegerFibre", "IntegralExtension", "IntegralJacobian"]
