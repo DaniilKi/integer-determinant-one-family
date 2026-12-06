@@ -6,7 +6,7 @@
 
 For every integer **d >= 3**, the paper gives a polynomial map of complex three-space with integer coefficients, Jacobian determinant +1, and exactly d preimages over a nonempty Zariski-open set. For every target with r != 0 the fibre is the set of simple roots of one polynomial h of degree d, and the identity d h - v h' = -(d-2)v^2 - (d-1) l v + d u gives fibre sizes d, d-2, d-3 or d-4, so the map is surjective exactly for d >= 5.
 
-**Priority.** All-degree families with the same generic fibre size and the same surjectivity threshold are due to Gallagher ([construction](https://jacobianfun.org/jacobian-explained)) and, as a public note, trevor050 ([gist](https://gist.github.com/trevor050/d460aecef73931964802dd14e442c86d)); a rescaling of Alpöge's map to determinant 1 was posted by N8 Programs on X on 20 July 2026; the tangent-line mechanism is Speyer's, written up by [Gao](https://arxiv.org/abs/2608.00222). The claim here is only the integral normalisation, the exact fibre rule for every target, and the short proof. Revised 6 December 2026.
+**Priority.** All-degree families with the same generic fibre size and the same surjectivity threshold are due to Alexis Gallagher ([preprint](https://doi.org/10.5281/zenodo.21479195), [construction](https://jacobianfun.org/jacobian-explained)) and, as a public note, trevor050 ([gist](https://gist.github.com/trevor050/d460aecef73931964802dd14e442c86d)); a rescaling of Alpöge's map to determinant 1 was posted by N8 Programs on X on 20 July 2026; the tangent-line mechanism is Speyer's, written up by [Gao](https://arxiv.org/abs/2608.00222). The claim here is only the integral normalisation, the exact fibre rule for every target, and the short proof. Revised 6 December 2026.
 
 ## Sequel: extension degrees
 

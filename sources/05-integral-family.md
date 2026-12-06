@@ -115,7 +115,7 @@ What the Lean statements do not say. (i) Nothing is formalised for $k\ne c$. (ii
 1. <a id="ref1"></a>S. Gao, *Counterexamples to the Jacobian conjecture in dimensions greater than two*, arXiv:[2608.00222](https://arxiv.org/abs/2608.00222) (v1 31 July 2026, v2 4 November 2026).
 2. <a id="ref2"></a>trevor050, public exact-image note on the all-degree family, [GitHub gist](https://gist.github.com/trevor050/d460aecef73931964802dd14e442c86d), 20 July 2026 (not independently reviewed).
 3. <a id="ref3"></a>D. Kiselev, *Extension degrees for the fibres of an integer determinant-one family*, this repository, `papers/extension-degrees/`.
-4. <a id="ref4"></a>A. Gallagher, [*Jacobian explained*](https://jacobianfun.org/jacobian-explained) (weighted-lift family; page updated 22 July 2026).
+4. <a id="ref4"></a>Alexis Gallagher, *An infinite family of counterexamples to the Jacobian Conjecture in dimension three: every generic fiber degree $n\ge3$ occurs*, preprint, Zenodo, 20 July 2026, doi:[10.5281/zenodo.21479195](https://doi.org/10.5281/zenodo.21479195) (description read); and [*The Jacobian counterexample, explained*](https://jacobianfun.org/jacobian-explained) (weighted-lift family; page updated 22 July 2026).
 5. <a id="ref5"></a>P. Migus, *Generic degrees of real polynomial Keller maps with non-dense image*, arXiv:[2607.21572](https://arxiv.org/abs/2607.21572) (v1 23 July 2026; abstract read only).
 6. <a id="ref6"></a>N8 Programs, post on X, 20 July 2026, `x.com/N8Programs/status/2079061392649302185` (read 6 December 2026; the map is given as an image).
 7. <a id="ref7"></a>E. Connell, L. van den Dries, *Injective polynomial maps and the Jacobian conjecture*, J. Pure Appl. Algebra 28 (1983), 235–239 (not opened; cited as quoted in [6]).
