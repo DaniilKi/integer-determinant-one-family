@@ -1,0 +1,51 @@
+{'d': 3, 'k': 1, 'det_is_one': True, 'quadratic_identity': True, 'bruteforce_fibres_match': True, 'max_fibre_over_Fell': 3}
+  d=3 ell=101 simple-root counts over closure, r=1: {0: 1, 1: 100, 3: 10100}
+  d=3 ell=103 simple-root counts over closure, r=1: {0: 1, 1: 102, 3: 10506}
+  d=3 ell=107 simple-root counts over closure, r=1: {0: 1, 1: 106, 3: 11342}
+  d=3 ell=109 simple-root counts over closure, r=1: {0: 1, 1: 108, 3: 11772}
+  d=3 ell=113 simple-root counts over closure, r=1: {0: 1, 1: 112, 3: 12656}
+  d=3 ell=127 simple-root counts over closure, r=1: {0: 1, 1: 126, 3: 16002}
+  d=3 ell=131 simple-root counts over closure, r=1: {0: 1, 1: 130, 3: 17030}
+{'d': 4, 'k': 2, 'det_is_one': True, 'quadratic_identity': True, 'bruteforce_fibres_match': True, 'max_fibre_over_Fell': 4}
+  d=4 ell=101 simple-root counts over closure, r=1: {0: 1, 1: 2, 2: 99, 4: 10099}
+  d=4 ell=103 simple-root counts over closure, r=1: {0: 1, 2: 101, 4: 10507}
+  d=4 ell=107 simple-root counts over closure, r=1: {0: 1, 2: 107, 4: 11341}
+  d=4 ell=109 simple-root counts over closure, r=1: {0: 1, 2: 109, 4: 11771}
+  d=4 ell=113 simple-root counts over closure, r=1: {0: 1, 2: 111, 4: 12657}
+  d=4 ell=127 simple-root counts over closure, r=1: {0: 1, 2: 125, 4: 16003}
+  d=4 ell=131 simple-root counts over closure, r=1: {0: 1, 2: 131, 4: 17029}
+{'d': 5, 'k': 3, 'det_is_one': True, 'quadratic_identity': True, 'bruteforce_fibres_match': True, 'max_fibre_over_Fell': 5}
+{'d': 5, 'k': 12, 'det_is_one': True, 'quadratic_identity': True}
+  d=5 ell=101 simple-root counts over closure, r=1: {1: 1, 2: 1, 3: 98, 5: 10101}
+  d=5 ell=103 simple-root counts over closure, r=1: {2: 3, 3: 100, 5: 10506}
+  d=5 ell=107 simple-root counts over closure, r=1: {1: 1, 2: 1, 3: 104, 5: 11343}
+  d=5 ell=109 simple-root counts over closure, r=1: {3: 109, 5: 11772}
+  d=5 ell=113 simple-root counts over closure, r=1: {1: 1, 2: 1, 3: 112, 5: 12655}
+  d=5 ell=127 simple-root counts over closure, r=1: {1: 3, 2: 3, 3: 118, 5: 16005}
+  d=5 ell=131 simple-root counts over closure, r=1: {1: 1, 2: 1, 3: 130, 5: 17029}
+{'d': 6, 'k': 4, 'det_is_one': True, 'quadratic_identity': True, 'bruteforce_fibres_match': True, 'max_fibre_over_Fell': 6}
+{'d': 6, 'k': 100, 'det_is_one': True, 'quadratic_identity': True}
+  d=6 ell=101 simple-root counts over closure, r=1: {4: 101, 6: 10100}
+  d=6 ell=103 simple-root counts over closure, r=1: {3: 2, 4: 101, 6: 10506}
+  d=6 ell=107 simple-root counts over closure, r=1: {2: 4, 4: 101, 6: 11344}
+  d=6 ell=109 simple-root counts over closure, r=1: {2: 2, 3: 4, 4: 101, 6: 11774}
+  d=6 ell=113 simple-root counts over closure, r=1: {3: 4, 4: 109, 6: 12656}
+  d=6 ell=127 simple-root counts over closure, r=1: {3: 2, 4: 125, 6: 16002}
+  d=6 ell=131 simple-root counts over closure, r=1: {2: 2, 3: 2, 4: 127, 6: 17030}
+{'d': 7, 'k': 5, 'det_is_one': True, 'quadratic_identity': True, 'bruteforce_fibres_match': True, 'max_fibre_over_Fell': 5}
+  d=7 ell=101 simple-root counts over closure, r=1: {5: 101, 7: 10100}
+  d=7 ell=103 simple-root counts over closure, r=1: {4: 1, 5: 102, 7: 10506}
+  d=7 ell=107 simple-root counts over closure, r=1: {4: 1, 5: 106, 7: 11342}
+  d=7 ell=109 simple-root counts over closure, r=1: {3: 2, 4: 1, 5: 108, 7: 11770}
+  d=7 ell=113 simple-root counts over closure, r=1: {4: 1, 5: 112, 7: 12656}
+  d=7 ell=127 simple-root counts over closure, r=1: {3: 2, 4: 1, 5: 124, 7: 16002}
+  d=7 ell=131 simple-root counts over closure, r=1: {5: 131, 7: 17030}
+{'d': 8, 'k': 6, 'det_is_one': True, 'quadratic_identity': True, 'bruteforce_fibres_match': True, 'max_fibre_over_Fell': 6}
+  d=8 ell=101 simple-root counts over closure, r=1: {4: 1, 6: 99, 8: 10101}
+  d=8 ell=103 simple-root counts over closure, r=1: {4: 6, 6: 91, 8: 10512}
+  d=8 ell=107 simple-root counts over closure, r=1: {4: 1, 6: 105, 8: 11343}
+  d=8 ell=109 simple-root counts over closure, r=1: {4: 9, 6: 103, 8: 11769}
+  d=8 ell=113 simple-root counts over closure, r=1: {4: 3, 5: 2, 6: 109, 8: 12655}
+  d=8 ell=127 simple-root counts over closure, r=1: {4: 3, 6: 121, 8: 16005}
+  d=8 ell=131 simple-root counts over closure, r=1: {4: 1, 5: 2, 6: 127, 8: 17031}
+PASS []

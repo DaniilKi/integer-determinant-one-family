@@ -1,0 +1,3 @@
+primes 7 <= p <= 3000: 427 tested, largest certificate prime l = 19
+PASS: U_(2p) is irreducible over Q for all 427 primes 7 <= p <= 3000
+exit=0
