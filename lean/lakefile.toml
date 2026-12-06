@@ -9,4 +9,4 @@ rev = "22b3946c0cfc13960cd238319acea76ae0d5f168"
 
 [[lean_lib]]
 name = "ReviewProofs"
-roots = ["FibreCount", "FibreJacobian", "FibreMap", "FibreMultiplicity", "FibreThreshold", "GenericFibre", "IntegerFamily", "IntegerFamilyAudit", "IntegerFibre", "IntegralExtension", "IntegralJacobian"]
+roots = ["FibreCount", "FibreJacobian", "FibreMap", "FibreMultiplicity", "FibreThreshold", "GenericFibre", "IntegerFamily", "IntegerFamilyAudit", "IntegerFibre", "IntegralExtension", "IntegralJacobian", "IntegerTangentGeometry", "IntegerTangentFibres", "GoodCharFibre", "OmittedTargets"]

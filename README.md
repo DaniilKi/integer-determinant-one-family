@@ -1,4 +1,4 @@
-# An integer determinant-one family of every generic fibre degree
+# An integer determinant-one family with exactly d generic preimages: integral normalisation and exact fibre rule
 
 **Daniil Kiselev · Research preprint**
 
@@ -12,7 +12,7 @@ For every integer **d >= 3**, the paper gives a polynomial map of complex three-
 
 [Extension degrees for the fibres of an integer determinant-one family (PDF)](papers/extension-degrees/extension-degrees.pdf) · [source](papers/extension-degrees/manuscript.md) · [checks](papers/extension-degrees/checks/)
 
-Over a finite field, a target that has a preimage over the algebraic closure has one over an extension of degree at most d, and this is sharp; the universal extension degree u(d) is computed for d = 3..14 (u(5)=30, u(13)=25740), satisfies (1/60-o(1))d <= log u(d) <= (1/3+o(1))d, and its rate does not converge (odd limit 1/3 relies on published theorems of Alsetri, Shao and Green taken as black boxes). A bitangent target can force four prime degrees at once (d = 284). The paper has a Status and scope section listing imported theorems; review is internal (AI research agents) and no outside specialist has reviewed it. The rate 13/40 along d = 2p is not claimed.
+Over a finite field, a target that has a preimage over the algebraic closure has one over an extension of degree at most d, and this is sharp; the universal extension degree u(d) is computed for d = 3..24 (u(5)=30, u(13)=25740), satisfies (1/60-o(1))d <= log u(d) <= (1/3+o(1))d, and its rate does not converge (odd limit 1/3 relies on published theorems of Alsetri, Shao and Green taken as black boxes). A bitangent target can force four prime degrees at once (d = 284). The paper has a Status and scope section listing imported theorems; review is internal (AI research agents) and no outside specialist has reviewed it. The rate 13/40 along d = 2p is not claimed.
 
 ## Reproduce
 
@@ -24,6 +24,6 @@ lake build
 lake env lean IntegerFamilyAudit.lean
 ```
 
-The toolchain and dependency revisions are pinned. The [saved external kernel audit](lean/Item5ExternalAudit.txt) identifies the export, checker and permitted axioms.
+The four Lean files added on 6 December 2026 (`IntegerTangentGeometry.lean`, `IntegerTangentFibres.lean`, `GoodCharFibre.lean`, `OmittedTargets.lean`) were each compiled alone through a gate; the full project has NOT been rebuilt with them; there is no independent kernel replay of the new declarations. The toolchain and dependency revisions are pinned. The [saved external kernel audit](lean/Item5ExternalAudit.txt) identifies the export, checker and permitted axioms.
 
-[LaTeX source](sources/05-integral-family.tex)
+[LaTeX source](sources/05-integral-family.tex) (predates the 6 December 2026 revision; the PDF and the Markdown source are current)
