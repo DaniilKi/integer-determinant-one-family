@@ -1,5 +1,7 @@
 # An integer determinant-one family with exactly d generic preimages: integral normalisation and exact fibre rule
 
+Archived on Zenodo: paper 05, [doi:10.5281/zenodo.24899014](https://doi.org/10.5281/zenodo.24899014); extension degrees, [doi:10.5281/zenodo.24899016](https://doi.org/10.5281/zenodo.24899016).
+
 **Daniil Kiselev · Research preprint**
 
 [Read the paper (PDF)](papers/05-integral-family.pdf) · [Proof on GitHub](sources/05-integral-family.md) · [Lean theorem statements](lean/IntegerFamily.lean) · [Lean audit](lean/IntegerFamilyAudit.lean)
